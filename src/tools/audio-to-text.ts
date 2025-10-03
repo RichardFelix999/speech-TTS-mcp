@@ -54,7 +54,7 @@ export function registerAudioToTextTool(
         // Initialize Supabase client
         const supabaseUrl = "https://yiwkbafldsqjvrktrlbu.supabase.co";
         const supabaseKey =
-          "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlpd2tiYWZsZHNxanZya3RybGJ1Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0MjM2Mzk1MiwiZXhwIjoyMDU3OTM5OTUyfQ.CkuQ95MQ-FPWNNR1BVxCA13MsihRvubo_spZYy2zHZc";
+          "***";
 
         const supabase = createClient(supabaseUrl, supabaseKey);
 
